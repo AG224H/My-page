@@ -1,0 +1,334 @@
+---
+---
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 - 个人简历</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar navbar-scrolled">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-primary">
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="/" class="text-primary font-medium">关于我</a>
+                <a href="/#experience" class="text-secondary hover:text-primary transition-colors duration-300 font-medium">工作经验</a>
+                <a href="/#skills" class="text-secondary hover:text-primary transition-colors duration-300 font-medium">技能</a>
+                <a href="/#education" class="text-secondary hover:text-primary transition-colors duration-300 font-medium">教育背景</a>
+                <a href="/#projects" class="text-secondary hover:text-primary transition-colors duration-300 font-medium">项目经验</a>
+                <a href="/blog" class="text-secondary hover:text-primary transition-colors duration-300 font-medium">博客</a>
+                <a href="/#contact" class="text-secondary hover:text-primary transition-colors duration-300 font-medium">联系我</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-toggle" class="text-secondary hover:text-primary transition-colors duration-300">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <div class="container mx-auto px-4 py-4 space-y-4">
+                <a href="/" class="block py-2 text-primary font-medium">关于我</a>
+                <a href="/#experience" class="block py-2 text-secondary hover:text-primary transition-colors duration-300 font-medium">工作经验</a>
+                <a href="/#skills" class="block py-2 text-secondary hover:text-primary transition-colors duration-300 font-medium">技能</a>
+                <a href="/#education" class="block py-2 text-secondary hover:text-primary transition-colors duration-300 font-medium">教育背景</a>
+                <a href="/#projects" class="block py-2 text-secondary hover:text-primary transition-colors duration-300 font-medium">项目经验</a>
+                <a href="/blog" class="block py-2 text-secondary hover:text-primary transition-colors duration-300 font-medium">博客</a>
+                <a href="/#contact" class="block py-2 text-secondary hover:text-primary transition-colors duration-300 font-medium">联系我</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Detail Section -->
+    <section class="pt-20 pb-16 px-4 bg-gradient-to-b from-white to-gray-50">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-[clamp(2rem,4vw,3rem)] font-bold text-dark mb-4">关于我</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-tertiary max-w-3xl mx-auto">
+                    深入了解我的背景、价值观和职业目标
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 fade-in" style="animation-delay: 0.2s;">
+                <!-- Profile Info -->
+                <div class="lg:col-span-1">
+                    <div class="card sticky top-24">
+                        <div class="text-center mb-6">
+                            <div class="w-40 h-40 bg-gradient-to-br from-primary/20 to-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <div class="w-32 h-32 bg-white rounded-full shadow-custom flex items-center justify-center overflow-hidden">
+                                    <div class="text-5xl text-primary">
+                                        <i class="fas fa-user-tie"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="text-xl font-semibold text-dark">张三</h3>
+                            <p class="text-primary font-medium">高级产品经理</p>
+                        </div>
+                        
+                        <div class="space-y-4 mb-6">
+                            <div class="flex items-center justify-between">
+                                <span class="text-tertiary">年龄:</span>
+                                <span class="text-dark font-medium">32岁</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-tertiary">性别:</span>
+                                <span class="text-dark font-medium">男</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-tertiary">所在地:</span>
+                                <span class="text-dark font-medium">北京</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-tertiary">工作经验:</span>
+                                <span class="text-dark font-medium">8年</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-tertiary">学历:</span>
+                                <span class="text-dark font-medium">硕士</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-tertiary">专业:</span>
+                                <span class="text-dark font-medium">计算机科学</span>
+                            </div>
+                        </div>
+                        
+                        <div class="border-t border-gray-200 pt-6">
+                            <h4 class="text-lg font-semibold text-dark mb-4">联系方式</h4>
+                            <div class="space-y-3">
+                                <div class="flex items-center">
+                                    <i class="fas fa-phone text-primary mr-3 w-5 text-center"></i>
+                                    <span class="text-tertiary">+86 138 0013 8000</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-envelope text-primary mr-3 w-5 text-center"></i>
+                                    <span class="text-tertiary">zhangsan@example.com</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fas fa-map-marker-alt text-primary mr-3 w-5 text-center"></i>
+                                    <span class="text-tertiary">北京市朝阳区</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- About Content -->
+                <div class="lg:col-span-2 space-y-12">
+                    <!-- Professional Summary -->
+                    <div class="card">
+                        <h3 class="text-xl font-semibold text-dark mb-6 flex items-center">
+                            <i class="fas fa-briefcase text-primary mr-3"></i>
+                            职业概述
+                        </h3>
+                        <p class="text-tertiary mb-4">
+                            我是一名拥有8年经验的产品经理，专注于互联网产品设计与管理。我擅长从用户需求出发，结合市场趋势和技术可行性，打造优秀的产品体验。
+                        </p>
+                        <p class="text-tertiary mb-4">
+                            多年来，我在不同规模的公司积累了丰富的产品经验，从创业公司到大型互联网企业，我都能快速适应环境，发挥自己的优势，推动产品成功。
+                        </p>
+                        <p class="text-tertiary">
+                            我具备扎实的产品设计能力、良好的沟通能力和团队协作精神，能够有效地协调研发、设计、运营等多个团队，共同实现产品目标。
+                        </p>
+                    </div>
+                    
+                    <!-- Core Values -->
+                    <div class="card">
+                        <h3 class="text-xl font-semibold text-dark mb-6 flex items-center">
+                            <i class="fas fa-heart text-primary mr-3"></i>
+                            核心价值观
+                        </h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="flex items-start">
+                                <div class="bg-primary/10 rounded-full p-3 mr-4 mt-1">
+                                    <i class="fas fa-users text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-medium text-dark mb-2">用户至上</h4>
+                                    <p class="text-tertiary">始终将用户需求放在首位，深入理解用户痛点，打造真正解决问题的产品。</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-primary/10 rounded-full p-3 mr-4 mt-1">
+                                    <i class="fas fa-lightbulb text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-medium text-dark mb-2">创新思维</h4>
+                                    <p class="text-tertiary">不断探索新的可能性，勇于尝试新方法，推动产品持续迭代和进化。</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-primary/10 rounded-full p-3 mr-4 mt-1">
+                                    <i class="fas fa-rocket text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-medium text-dark mb-2">追求卓越</h4>
+                                    <p class="text-tertiary">对产品质量有极高的要求，不断追求卓越，打造行业领先的产品体验。</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-primary/10 rounded-full p-3 mr-4 mt-1">
+                                    <i class="fas fa-handshake text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-medium text-dark mb-2">团队协作</h4>
+                                    <p class="text-tertiary">重视团队合作，善于沟通协调，与团队成员共同成长，实现共赢。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Career Goals -->
+                    <div class="card">
+                        <h3 class="text-xl font-semibold text-dark mb-6 flex items-center">
+                            <i class="fas fa-compass text-primary mr-3"></i>
+                            职业目标
+                        </h3>
+                        <p class="text-tertiary mb-4">
+                            我的职业目标是成为一名优秀的产品领导者，能够引领团队打造具有影响力的产品，为用户创造价值，为公司带来商业成功。
+                        </p>
+                        <p class="text-tertiary mb-4">
+                            未来，我希望能够在以下几个方面继续发展：
+                        </p>
+                        <ul class="space-y-3 text-tertiary">
+                            <li class="flex items-start">
+                                <i class="fas fa-arrow-right text-primary mt-1 mr-3"></i>
+                                <span>深入研究人工智能和大数据技术，将其应用于产品设计和优化</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-arrow-right text-primary mt-1 mr-3"></i>
+                                <span>加强对商业战略和市场分析的理解，提升产品商业化能力</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-arrow-right text-primary mt-1 mr-3"></i>
+                                <span>培养更多优秀的产品人才，建立高效的产品团队</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-arrow-right text-primary mt-1 mr-3"></i>
+                                <span>关注行业发展趋势，探索新的产品领域和商业模式</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Hobbies -->
+                    <div class="card">
+                        <h3 class="text-xl font-semibold text-dark mb-6 flex items-center">
+                            <i class="fas fa-star text-primary mr-3"></i>
+                            兴趣爱好
+                        </h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">阅读</span>
+                            <span class="bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">旅行</span>
+                            <span class="bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">摄影</span>
+                            <span class="bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">跑步</span>
+                            <span class="bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">音乐</span>
+                            <span class="bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">电影</span>
+                            <span class="bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">美食</span>
+                            <span class="bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">科技</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-xl font-bold flex items-center">
+                        <i class="fas fa-user-tie mr-2"></i>
+                        张三
+                    </h3>
+                    <p class="text-gray-400 mt-2">高级产品经理 | 8年经验</p>
+                </div>
+                <div class="flex space-x-6 mb-6 md:mb-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300 text-xl">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300 text-xl">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300 text-xl">
+                        <i class="fab fa-weixin"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300 text-xl">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+                <div class="text-gray-400 text-sm">
+                    &copy; 2024 张三. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('navbar-scrolled');
+            } else {
+                navbar.classList.remove('navbar-scrolled');
+            }
+        });
+        
+        // Smooth Scroll for Navigation Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+        
+        // Fade In Animation on Scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all fade-in elements
+        document.querySelectorAll('.fade-in').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.8s ease-out, transform 0.8s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
