@@ -1483,6 +1483,7 @@
                 navLinks.forEach((link) => {
                     link.addEventListener("click", function (e) {
                         // Get target section ID
+                        // @ts-ignore
                         const targetId = this.getAttribute("href");
 
                         // If it's not an internal link (doesn't start with #), let it function normally
@@ -1499,6 +1500,7 @@
                         );
 
                         // Add active class to clicked link
+                        // @ts-ignore
                         this.classList.add("active");
 
                         // Add active class to target content
@@ -1576,6 +1578,7 @@
             document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
                 anchor.addEventListener("click", function (e) {
                     e.preventDefault();
+                    // @ts-ignore
                     const href = this.getAttribute("href");
                     if (href) {
                         const target = document.querySelector(href);
